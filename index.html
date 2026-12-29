@@ -1,0 +1,132 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Age and Date Calculator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header id="top">
+    <h1>Age and Date Calculator</h1>
+    <p>Calculate Your Age and Discover Date Differences</p>
+</header>
+
+<nav>
+    <a href="#home">Home</a>
+    <a href="#age">Age Calculator</a>
+    <a href="#date">Date Calculator</a>
+    <a href="#about">About</a>
+    <a href="#thank-you">Thank You</a>
+    <a href="document.html">Documentation</a>
+</nav>
+
+<main>
+
+<section id="home" class="home">
+    <div class="home-content">
+        <p class="label">✦ WELCOME ✦</p>
+
+        <h2>
+            CALCULATE YOUR TIME
+            <span>MAKE EVERY DAY COUNT</span>
+        </h2>
+
+        <p>
+            Discover your exact age and calculate
+            the difference between two dates easily.
+        </p>
+
+        <div class="stats">
+            <span>🎂 Age Calculator</span>
+            <span>📅 Date Calculator</span>
+            <span>⏰ Time Difference</span>
+        </div>
+
+        <a href="#age" class="btn">Calculate Now</a>
+
+        <a href="Gayu.pdf"
+           target="_blank"
+           class="doc-btn">📄 View Documentation</a>
+    </div>
+</section>
+
+<section id="age">
+    <h2>🎂 Age Calculator</h2>
+    <p>Calculate your exact age using your date of birth.</p>
+
+    <div class="calculator-box">
+        <label>Enter Your Date of Birth</label>
+        <input type="date" id="dob">
+
+        <button onclick="calculateAge()">Calculate Age</button>
+
+        <div id="ageResult" class="result">
+            Your age will appear here.
+        </div>
+    </div>
+</section>
+
+<section id="date">
+    <h2>📅 Date Calculator</h2>
+    <p>Calculate the difference between two dates.</p>
+
+    <div class="calculator-box">
+        <label>Start Date</label>
+        <input type="date" id="startDate">
+
+        <label>End Date</label>
+        <input type="date" id="endDate">
+
+        <button onclick="calculateDate()">Calculate Difference</button>
+
+        <div id="dateResult" class="result">
+            Date difference will appear here.
+        </div>
+    </div>
+</section>
+
+<section id="about">
+    <h2>About Our Project</h2>
+
+    <div class="about-box">
+        <p>
+            Age and Date Calculator is a simple web application
+            developed using HTML, CSS and JavaScript.
+            It helps users calculate their exact age and
+            find the difference between two dates.
+            The system provides quick and accurate results
+            through a user-friendly interface.
+        </p>
+    </div>
+</section>
+
+<section id="thank-you">
+    <div class="thank-card">
+        <div class="emoji">🎉</div>
+        <p>✦ MISSION COMPLETED ✦</p>
+
+        <h2>THANK YOU!</h2>
+
+        <p>
+            Thank you for using Age and Date Calculator.
+            Make every moment meaningful!
+        </p>
+
+        <a href="#home" class="btn">🏠 Back to Home</a>
+    </div>
+</section>
+
+</main>
+
+<footer>
+    <p>© 2026 Age and Date Calculator | All Rights Reserved</p>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
